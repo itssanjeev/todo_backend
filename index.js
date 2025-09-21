@@ -5,7 +5,7 @@ const mongoose = require('mongoose')
 const {UserModel, TodoModel} = require('./db')
 const {auth, JWT_SECRET} = require('./auth')
 
-mongoose.connect('mongodb+srv://sanjeevkumar25204_db_user:s58nOmIlON8heh7R@cluster0.qu6y1ow.mongodb.net/');
+mongoose.connect('');
 const app = express();
 app.use(express.json());
 
